@@ -1,4 +1,7 @@
 package com.devconnect.DevConnect.repository;
 
-public class SkillRepository {
+import com.devconnect.DevConnect.model.Skill;
+import org.springframework.data.jpa.repository.JpaRepository;
+
+public interface SkillRepository extends JpaRepository<Skill, Long> {
 }

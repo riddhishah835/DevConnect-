@@ -95,4 +95,8 @@ public class CreateDeveloperRequestDTO {
     public void setYearsOfExperience(Double yearsOfExperience) {
         this.yearsOfExperience = yearsOfExperience;
     }
+    private java.util.List<Long> skillIds;
+
+    public java.util.List<Long> getSkillIds() { return skillIds; }
+    public void setSkillIds(java.util.List<Long> skillIds) { this.skillIds = skillIds; }
 }

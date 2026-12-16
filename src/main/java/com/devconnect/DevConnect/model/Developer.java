@@ -202,6 +202,9 @@ public class Developer {
     }
 
     public int getActiveProjectCount() {
-        return projectsOwned.size();
+        return projectsOwned == null ? 0 : projectsOwned.size();
     }
-}
+
+    public void setSkills(List<Skill> skills) {
+        this.skills = skills;
+    } }
